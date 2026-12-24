@@ -4,7 +4,7 @@ module top_module (
   output q 
 );
 
-  wire q1,
+  wire q1;
   wire q2;
 
   my_dff u1 (
